@@ -1,0 +1,28 @@
+{
+  "reference": "Horizontally mirrored Dec 3 calibration",
+  "image_size_px": [
+    640,
+    480
+  ],
+  "source_tl_tr_br_bl": [
+    [
+      175.0,
+      180
+    ],
+    [
+      458.5,
+      180
+    ],
+    [
+      594.0,
+      376
+    ],
+    [
+      67.0,
+      376
+    ]
+  ],
+  "destination_width_px": 160,
+  "destination_span_px": 256,
+  "scope": "Approximate four-point warp from first straight frame. Longitudinal scale is a display assumption, not a measured rectangle."
+}

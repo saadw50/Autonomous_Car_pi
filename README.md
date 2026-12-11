@@ -4,6 +4,10 @@ A Raspberry Pi 5 + Arduino prototype that follows a lane, detects objects, stops
 for stop signs, and performs a U-turn. The Pi does perception and planning; the
 Arduino runs safety-critical motor control over a CRC-framed serial protocol.
 
+## White-tape bend detection benchmark
+
+See the offline test of 449 saved camera frames, with a labelled gallery, per-frame results, and the exact preview code and camera inputs needed to rerun it. The report separates real right-bend footage from the mirrored left-bend check. [Bend detection benchmark](benchmarks/lane_turn_detection/README.md)
+
 ```
  Camera (IMX708) ─► lane.py ─┐
                              ├─► state_machine.py ─► controller.py ─► motor_link.py ─► Arduino ─► motors

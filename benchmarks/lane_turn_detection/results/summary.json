@@ -1,0 +1,127 @@
+{
+  "frames": 449,
+  "full_image_labels": {
+    "RIGHT": 189,
+    "NO_BEND": 92,
+    "AMBIGUOUS": 11,
+    "LEFT": 67,
+    "NO_LANE": 90
+  },
+  "bend_frames": 256,
+  "bend_outcomes": {
+    "no_confirmed_bend": 242,
+    "matched_direction": 14
+  },
+  "breakdown": {
+    "straight_reference": {
+      "frames": 25,
+      "visible_bends": 25,
+      "observed_pair_in_bend_frames": 25,
+      "preview_labels_on_bend_frames": {
+        "UNCLEAR": 20,
+        "STRAIGHT": 5
+      },
+      "matched": 0,
+      "matching_curve_candidates": 0,
+      "false_turn_labels_on_non_bends": 0
+    },
+    "straight_second_recording": {
+      "frames": 40,
+      "visible_bends": 0,
+      "observed_pair_in_bend_frames": 0,
+      "preview_labels_on_bend_frames": {},
+      "matched": 0,
+      "matching_curve_candidates": 0,
+      "false_turn_labels_on_non_bends": 0
+    },
+    "right_reference": {
+      "frames": 67,
+      "visible_bends": 67,
+      "observed_pair_in_bend_frames": 61,
+      "preview_labels_on_bend_frames": {
+        "UNCLEAR": 35,
+        "STRAIGHT": 28,
+        "RIGHT": 4
+      },
+      "matched": 4,
+      "matching_curve_candidates": 6,
+      "false_turn_labels_on_non_bends": 0
+    },
+    "right_hand_guided": {
+      "frames": 100,
+      "visible_bends": 97,
+      "observed_pair_in_bend_frames": 55,
+      "preview_labels_on_bend_frames": {
+        "UNCLEAR": 82,
+        "STRAIGHT": 9,
+        "RIGHT": 6
+      },
+      "matched": 6,
+      "matching_curve_candidates": 8,
+      "false_turn_labels_on_non_bends": 0
+    },
+    "left_mirrored": {
+      "frames": 67,
+      "visible_bends": 67,
+      "observed_pair_in_bend_frames": 61,
+      "preview_labels_on_bend_frames": {
+        "UNCLEAR": 35,
+        "STRAIGHT": 28,
+        "LEFT": 4
+      },
+      "matched": 4,
+      "matching_curve_candidates": 6,
+      "false_turn_labels_on_non_bends": 0
+    },
+    "ambiguous_marking": {
+      "frames": 60,
+      "visible_bends": 0,
+      "observed_pair_in_bend_frames": 0,
+      "preview_labels_on_bend_frames": {},
+      "matched": 0,
+      "matching_curve_candidates": 0,
+      "false_turn_labels_on_non_bends": 0
+    },
+    "no_lane": {
+      "frames": 90,
+      "visible_bends": 0,
+      "observed_pair_in_bend_frames": 0,
+      "preview_labels_on_bend_frames": {},
+      "matched": 0,
+      "matching_curve_candidates": 0,
+      "false_turn_labels_on_non_bends": 0
+    }
+  },
+  "confirmed_runs": [
+    {
+      "group": "right_reference",
+      "source_kind": "real",
+      "direction": "RIGHT",
+      "first_frame": 53,
+      "last_frame": 56,
+      "first_time_s": "3.125",
+      "last_time_s": "3.298",
+      "frames": 4
+    },
+    {
+      "group": "right_hand_guided",
+      "source_kind": "real",
+      "direction": "RIGHT",
+      "first_frame": 50,
+      "last_frame": 55,
+      "first_time_s": "9.985689",
+      "last_time_s": "11.005639",
+      "frames": 6
+    },
+    {
+      "group": "left_mirrored",
+      "source_kind": "mirrored",
+      "direction": "LEFT",
+      "first_frame": 53,
+      "last_frame": 56,
+      "first_time_s": "3.125",
+      "last_time_s": "3.298",
+      "frames": 4
+    }
+  ]
+}

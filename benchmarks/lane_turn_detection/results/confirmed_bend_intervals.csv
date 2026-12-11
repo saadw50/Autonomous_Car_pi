@@ -1,0 +1,4 @@
+group,source_kind,direction,first_frame,last_frame,first_time_s,last_time_s,frames
+right_reference,real,RIGHT,53,56,3.125,3.298,4
+right_hand_guided,real,RIGHT,50,55,9.985689,11.005639,6
+left_mirrored,mirrored,LEFT,53,56,3.125,3.298,4

@@ -1,0 +1,450 @@
+group,source_index,time_s,image,source,transform,expected_turn_in_reviewed_window
+straight_reference,0,0.0,images/straight_reference/frame_0000.png,output/straight_run_20261203/retest_frames/frame_0000.png,original file,
+straight_reference,1,0.063,images/straight_reference/frame_0001.png,output/straight_run_20261203/retest_frames/frame_0001.png,original file,
+straight_reference,2,0.125,images/straight_reference/frame_0002.png,output/straight_run_20261203/retest_frames/frame_0002.png,original file,
+straight_reference,3,0.183,images/straight_reference/frame_0003.png,output/straight_run_20261203/retest_frames/frame_0003.png,original file,
+straight_reference,4,0.244,images/straight_reference/frame_0004.png,output/straight_run_20261203/retest_frames/frame_0004.png,original file,
+straight_reference,5,0.314,images/straight_reference/frame_0005.png,output/straight_run_20261203/retest_frames/frame_0005.png,original file,STRAIGHT
+straight_reference,6,0.384,images/straight_reference/frame_0006.png,output/straight_run_20261203/retest_frames/frame_0006.png,original file,STRAIGHT
+straight_reference,7,0.444,images/straight_reference/frame_0007.png,output/straight_run_20261203/retest_frames/frame_0007.png,original file,STRAIGHT
+straight_reference,8,0.502,images/straight_reference/frame_0008.png,output/straight_run_20261203/retest_frames/frame_0008.png,original file,STRAIGHT
+straight_reference,9,0.561,images/straight_reference/frame_0009.png,output/straight_run_20261203/retest_frames/frame_0009.png,original file,STRAIGHT
+straight_reference,10,0.62,images/straight_reference/frame_0010.png,output/straight_run_20261203/retest_frames/frame_0010.png,original file,STRAIGHT
+straight_reference,11,0.684,images/straight_reference/frame_0011.png,output/straight_run_20261203/retest_frames/frame_0011.png,original file,STRAIGHT
+straight_reference,12,0.744,images/straight_reference/frame_0012.png,output/straight_run_20261203/retest_frames/frame_0012.png,original file,STRAIGHT
+straight_reference,13,0.802,images/straight_reference/frame_0013.png,output/straight_run_20261203/retest_frames/frame_0013.png,original file,STRAIGHT
+straight_reference,14,0.862,images/straight_reference/frame_0014.png,output/straight_run_20261203/retest_frames/frame_0014.png,original file,STRAIGHT
+straight_reference,15,0.917,images/straight_reference/frame_0015.png,output/straight_run_20261203/retest_frames/frame_0015.png,original file,STRAIGHT
+straight_reference,16,0.973,images/straight_reference/frame_0016.png,output/straight_run_20261203/retest_frames/frame_0016.png,original file,STRAIGHT
+straight_reference,17,1.033,images/straight_reference/frame_0017.png,output/straight_run_20261203/retest_frames/frame_0017.png,original file,STRAIGHT
+straight_reference,18,1.087,images/straight_reference/frame_0018.png,output/straight_run_20261203/retest_frames/frame_0018.png,original file,STRAIGHT
+straight_reference,19,1.143,images/straight_reference/frame_0019.png,output/straight_run_20261203/retest_frames/frame_0019.png,original file,STRAIGHT
+straight_reference,20,1.198,images/straight_reference/frame_0020.png,output/straight_run_20261203/retest_frames/frame_0020.png,original file,STRAIGHT
+straight_reference,21,1.255,images/straight_reference/frame_0021.png,output/straight_run_20261203/retest_frames/frame_0021.png,original file,STRAIGHT
+straight_reference,22,1.316,images/straight_reference/frame_0022.png,output/straight_run_20261203/retest_frames/frame_0022.png,original file,STRAIGHT
+straight_reference,23,1.381,images/straight_reference/frame_0023.png,output/straight_run_20261203/retest_frames/frame_0023.png,original file,STRAIGHT
+straight_reference,24,1.439,images/straight_reference/frame_0024.png,output/straight_run_20261203/retest_frames/frame_0024.png,original file,STRAIGHT
+straight_second_recording,0,0.0,images/straight_second_recording/frame_0000.jpg,output/manual_drives/20261206_110626/frames/frame_000000.jpg,original file,
+straight_second_recording,1,0.091794,images/straight_second_recording/frame_0001.jpg,output/manual_drives/20261206_110626/frames/frame_000001.jpg,original file,
+straight_second_recording,2,0.183582,images/straight_second_recording/frame_0002.jpg,output/manual_drives/20261206_110626/frames/frame_000002.jpg,original file,
+straight_second_recording,3,0.275383,images/straight_second_recording/frame_0003.jpg,output/manual_drives/20261206_110626/frames/frame_000003.jpg,original file,
+straight_second_recording,4,0.367156,images/straight_second_recording/frame_0004.jpg,output/manual_drives/20261206_110626/frames/frame_000004.jpg,original file,
+straight_second_recording,5,0.504826,images/straight_second_recording/frame_0005.jpg,output/manual_drives/20261206_110626/frames/frame_000005.jpg,original file,
+straight_second_recording,6,0.596611,images/straight_second_recording/frame_0006.jpg,output/manual_drives/20261206_110626/frames/frame_000006.jpg,original file,
+straight_second_recording,7,0.688389,images/straight_second_recording/frame_0007.jpg,output/manual_drives/20261206_110626/frames/frame_000007.jpg,original file,
+straight_second_recording,8,0.780172,images/straight_second_recording/frame_0008.jpg,output/manual_drives/20261206_110626/frames/frame_000008.jpg,original file,
+straight_second_recording,9,0.871953,images/straight_second_recording/frame_0009.jpg,output/manual_drives/20261206_110626/frames/frame_000009.jpg,original file,
+straight_second_recording,10,1.009624,images/straight_second_recording/frame_0010.jpg,output/manual_drives/20261206_110626/frames/frame_000010.jpg,original file,STRAIGHT
+straight_second_recording,11,1.101423,images/straight_second_recording/frame_0011.jpg,output/manual_drives/20261206_110626/frames/frame_000011.jpg,original file,STRAIGHT
+straight_second_recording,12,1.193187,images/straight_second_recording/frame_0012.jpg,output/manual_drives/20261206_110626/frames/frame_000012.jpg,original file,STRAIGHT
+straight_second_recording,13,1.284972,images/straight_second_recording/frame_0013.jpg,output/manual_drives/20261206_110626/frames/frame_000013.jpg,original file,STRAIGHT
+straight_second_recording,14,1.376742,images/straight_second_recording/frame_0014.jpg,output/manual_drives/20261206_110626/frames/frame_000014.jpg,original file,STRAIGHT
+straight_second_recording,15,1.514405,images/straight_second_recording/frame_0015.jpg,output/manual_drives/20261206_110626/frames/frame_000015.jpg,original file,STRAIGHT
+straight_second_recording,16,1.606181,images/straight_second_recording/frame_0016.jpg,output/manual_drives/20261206_110626/frames/frame_000016.jpg,original file,STRAIGHT
+straight_second_recording,17,1.697949,images/straight_second_recording/frame_0017.jpg,output/manual_drives/20261206_110626/frames/frame_000017.jpg,original file,STRAIGHT
+straight_second_recording,18,1.789728,images/straight_second_recording/frame_0018.jpg,output/manual_drives/20261206_110626/frames/frame_000018.jpg,original file,STRAIGHT
+straight_second_recording,19,1.881497,images/straight_second_recording/frame_0019.jpg,output/manual_drives/20261206_110626/frames/frame_000019.jpg,original file,STRAIGHT
+straight_second_recording,20,1.973276,images/straight_second_recording/frame_0020.jpg,output/manual_drives/20261206_110626/frames/frame_000020.jpg,original file,STRAIGHT
+straight_second_recording,21,2.110937,images/straight_second_recording/frame_0021.jpg,output/manual_drives/20261206_110626/frames/frame_000021.jpg,original file,STRAIGHT
+straight_second_recording,22,2.202708,images/straight_second_recording/frame_0022.jpg,output/manual_drives/20261206_110626/frames/frame_000022.jpg,original file,STRAIGHT
+straight_second_recording,23,2.294487,images/straight_second_recording/frame_0023.jpg,output/manual_drives/20261206_110626/frames/frame_000023.jpg,original file,STRAIGHT
+straight_second_recording,24,2.38625,images/straight_second_recording/frame_0024.jpg,output/manual_drives/20261206_110626/frames/frame_000024.jpg,original file,STRAIGHT
+straight_second_recording,25,2.478018,images/straight_second_recording/frame_0025.jpg,output/manual_drives/20261206_110626/frames/frame_000025.jpg,original file,STRAIGHT
+straight_second_recording,26,2.61567,images/straight_second_recording/frame_0026.jpg,output/manual_drives/20261206_110626/frames/frame_000026.jpg,original file,STRAIGHT
+straight_second_recording,27,2.707441,images/straight_second_recording/frame_0027.jpg,output/manual_drives/20261206_110626/frames/frame_000027.jpg,original file,STRAIGHT
+straight_second_recording,28,2.799209,images/straight_second_recording/frame_0028.jpg,output/manual_drives/20261206_110626/frames/frame_000028.jpg,original file,STRAIGHT
+straight_second_recording,29,2.890971,images/straight_second_recording/frame_0029.jpg,output/manual_drives/20261206_110626/frames/frame_000029.jpg,original file,STRAIGHT
+straight_second_recording,30,2.98274,images/straight_second_recording/frame_0030.jpg,output/manual_drives/20261206_110626/frames/frame_000030.jpg,original file,STRAIGHT
+straight_second_recording,31,3.074509,images/straight_second_recording/frame_0031.jpg,output/manual_drives/20261206_110626/frames/frame_000031.jpg,original file,STRAIGHT
+straight_second_recording,32,3.212165,images/straight_second_recording/frame_0032.jpg,output/manual_drives/20261206_110626/frames/frame_000032.jpg,original file,STRAIGHT
+straight_second_recording,33,3.303941,images/straight_second_recording/frame_0033.jpg,output/manual_drives/20261206_110626/frames/frame_000033.jpg,original file,STRAIGHT
+straight_second_recording,34,3.395692,images/straight_second_recording/frame_0034.jpg,output/manual_drives/20261206_110626/frames/frame_000034.jpg,original file,STRAIGHT
+straight_second_recording,35,3.487457,images/straight_second_recording/frame_0035.jpg,output/manual_drives/20261206_110626/frames/frame_000035.jpg,original file,STRAIGHT
+straight_second_recording,36,3.579221,images/straight_second_recording/frame_0036.jpg,output/manual_drives/20261206_110626/frames/frame_000036.jpg,original file,STRAIGHT
+straight_second_recording,37,3.716861,images/straight_second_recording/frame_0037.jpg,output/manual_drives/20261206_110626/frames/frame_000037.jpg,original file,STRAIGHT
+straight_second_recording,38,3.808624,images/straight_second_recording/frame_0038.jpg,output/manual_drives/20261206_110626/frames/frame_000038.jpg,original file,STRAIGHT
+straight_second_recording,39,3.900384,images/straight_second_recording/frame_0039.jpg,output/manual_drives/20261206_110626/frames/frame_000039.jpg,original file,STRAIGHT
+right_reference,0,0.0,images/right_reference/frame_0000.png,output/straight_run_20261203/wide_drive_frames/frame_0000.png,original file,
+right_reference,1,0.062,images/right_reference/frame_0001.png,output/straight_run_20261203/wide_drive_frames/frame_0001.png,original file,
+right_reference,2,0.125,images/right_reference/frame_0002.png,output/straight_run_20261203/wide_drive_frames/frame_0002.png,original file,
+right_reference,3,0.184,images/right_reference/frame_0003.png,output/straight_run_20261203/wide_drive_frames/frame_0003.png,original file,
+right_reference,4,0.253,images/right_reference/frame_0004.png,output/straight_run_20261203/wide_drive_frames/frame_0004.png,original file,
+right_reference,5,0.325,images/right_reference/frame_0005.png,output/straight_run_20261203/wide_drive_frames/frame_0005.png,original file,
+right_reference,6,0.387,images/right_reference/frame_0006.png,output/straight_run_20261203/wide_drive_frames/frame_0006.png,original file,
+right_reference,7,0.448,images/right_reference/frame_0007.png,output/straight_run_20261203/wide_drive_frames/frame_0007.png,original file,
+right_reference,8,0.507,images/right_reference/frame_0008.png,output/straight_run_20261203/wide_drive_frames/frame_0008.png,original file,
+right_reference,9,0.569,images/right_reference/frame_0009.png,output/straight_run_20261203/wide_drive_frames/frame_0009.png,original file,
+right_reference,10,0.63,images/right_reference/frame_0010.png,output/straight_run_20261203/wide_drive_frames/frame_0010.png,original file,
+right_reference,11,0.695,images/right_reference/frame_0011.png,output/straight_run_20261203/wide_drive_frames/frame_0011.png,original file,
+right_reference,12,0.757,images/right_reference/frame_0012.png,output/straight_run_20261203/wide_drive_frames/frame_0012.png,original file,
+right_reference,13,0.817,images/right_reference/frame_0013.png,output/straight_run_20261203/wide_drive_frames/frame_0013.png,original file,
+right_reference,14,0.876,images/right_reference/frame_0014.png,output/straight_run_20261203/wide_drive_frames/frame_0014.png,original file,
+right_reference,15,0.935,images/right_reference/frame_0015.png,output/straight_run_20261203/wide_drive_frames/frame_0015.png,original file,
+right_reference,16,0.99,images/right_reference/frame_0016.png,output/straight_run_20261203/wide_drive_frames/frame_0016.png,original file,
+right_reference,17,1.05,images/right_reference/frame_0017.png,output/straight_run_20261203/wide_drive_frames/frame_0017.png,original file,
+right_reference,18,1.108,images/right_reference/frame_0018.png,output/straight_run_20261203/wide_drive_frames/frame_0018.png,original file,
+right_reference,19,1.163,images/right_reference/frame_0019.png,output/straight_run_20261203/wide_drive_frames/frame_0019.png,original file,
+right_reference,20,1.222,images/right_reference/frame_0020.png,output/straight_run_20261203/wide_drive_frames/frame_0020.png,original file,
+right_reference,21,1.281,images/right_reference/frame_0021.png,output/straight_run_20261203/wide_drive_frames/frame_0021.png,original file,
+right_reference,22,1.336,images/right_reference/frame_0022.png,output/straight_run_20261203/wide_drive_frames/frame_0022.png,original file,
+right_reference,23,1.394,images/right_reference/frame_0023.png,output/straight_run_20261203/wide_drive_frames/frame_0023.png,original file,
+right_reference,24,1.452,images/right_reference/frame_0024.png,output/straight_run_20261203/wide_drive_frames/frame_0024.png,original file,
+right_reference,25,1.507,images/right_reference/frame_0025.png,output/straight_run_20261203/wide_drive_frames/frame_0025.png,original file,
+right_reference,26,1.567,images/right_reference/frame_0026.png,output/straight_run_20261203/wide_drive_frames/frame_0026.png,original file,
+right_reference,27,1.625,images/right_reference/frame_0027.png,output/straight_run_20261203/wide_drive_frames/frame_0027.png,original file,
+right_reference,28,1.68,images/right_reference/frame_0028.png,output/straight_run_20261203/wide_drive_frames/frame_0028.png,original file,
+right_reference,29,1.739,images/right_reference/frame_0029.png,output/straight_run_20261203/wide_drive_frames/frame_0029.png,original file,
+right_reference,30,1.796,images/right_reference/frame_0030.png,output/straight_run_20261203/wide_drive_frames/frame_0030.png,original file,
+right_reference,31,1.851,images/right_reference/frame_0031.png,output/straight_run_20261203/wide_drive_frames/frame_0031.png,original file,
+right_reference,32,1.909,images/right_reference/frame_0032.png,output/straight_run_20261203/wide_drive_frames/frame_0032.png,original file,
+right_reference,33,1.967,images/right_reference/frame_0033.png,output/straight_run_20261203/wide_drive_frames/frame_0033.png,original file,
+right_reference,34,2.022,images/right_reference/frame_0034.png,output/straight_run_20261203/wide_drive_frames/frame_0034.png,original file,
+right_reference,35,2.082,images/right_reference/frame_0035.png,output/straight_run_20261203/wide_drive_frames/frame_0035.png,original file,
+right_reference,36,2.14,images/right_reference/frame_0036.png,output/straight_run_20261203/wide_drive_frames/frame_0036.png,original file,
+right_reference,37,2.197,images/right_reference/frame_0037.png,output/straight_run_20261203/wide_drive_frames/frame_0037.png,original file,
+right_reference,38,2.256,images/right_reference/frame_0038.png,output/straight_run_20261203/wide_drive_frames/frame_0038.png,original file,
+right_reference,39,2.312,images/right_reference/frame_0039.png,output/straight_run_20261203/wide_drive_frames/frame_0039.png,original file,
+right_reference,40,2.371,images/right_reference/frame_0040.png,output/straight_run_20261203/wide_drive_frames/frame_0040.png,original file,
+right_reference,41,2.43,images/right_reference/frame_0041.png,output/straight_run_20261203/wide_drive_frames/frame_0041.png,original file,
+right_reference,42,2.486,images/right_reference/frame_0042.png,output/straight_run_20261203/wide_drive_frames/frame_0042.png,original file,
+right_reference,43,2.545,images/right_reference/frame_0043.png,output/straight_run_20261203/wide_drive_frames/frame_0043.png,original file,
+right_reference,44,2.603,images/right_reference/frame_0044.png,output/straight_run_20261203/wide_drive_frames/frame_0044.png,original file,
+right_reference,45,2.658,images/right_reference/frame_0045.png,output/straight_run_20261203/wide_drive_frames/frame_0045.png,original file,
+right_reference,46,2.717,images/right_reference/frame_0046.png,output/straight_run_20261203/wide_drive_frames/frame_0046.png,original file,
+right_reference,47,2.776,images/right_reference/frame_0047.png,output/straight_run_20261203/wide_drive_frames/frame_0047.png,original file,
+right_reference,48,2.831,images/right_reference/frame_0048.png,output/straight_run_20261203/wide_drive_frames/frame_0048.png,original file,
+right_reference,49,2.89,images/right_reference/frame_0049.png,output/straight_run_20261203/wide_drive_frames/frame_0049.png,original file,
+right_reference,50,2.948,images/right_reference/frame_0050.png,output/straight_run_20261203/wide_drive_frames/frame_0050.png,original file,
+right_reference,51,3.004,images/right_reference/frame_0051.png,output/straight_run_20261203/wide_drive_frames/frame_0051.png,original file,RIGHT
+right_reference,52,3.065,images/right_reference/frame_0052.png,output/straight_run_20261203/wide_drive_frames/frame_0052.png,original file,RIGHT
+right_reference,53,3.125,images/right_reference/frame_0053.png,output/straight_run_20261203/wide_drive_frames/frame_0053.png,original file,RIGHT
+right_reference,54,3.18,images/right_reference/frame_0054.png,output/straight_run_20261203/wide_drive_frames/frame_0054.png,original file,RIGHT
+right_reference,55,3.239,images/right_reference/frame_0055.png,output/straight_run_20261203/wide_drive_frames/frame_0055.png,original file,RIGHT
+right_reference,56,3.298,images/right_reference/frame_0056.png,output/straight_run_20261203/wide_drive_frames/frame_0056.png,original file,RIGHT
+right_reference,57,3.354,images/right_reference/frame_0057.png,output/straight_run_20261203/wide_drive_frames/frame_0057.png,original file,RIGHT
+right_reference,58,3.415,images/right_reference/frame_0058.png,output/straight_run_20261203/wide_drive_frames/frame_0058.png,original file,RIGHT
+right_reference,59,3.474,images/right_reference/frame_0059.png,output/straight_run_20261203/wide_drive_frames/frame_0059.png,original file,
+right_reference,60,3.531,images/right_reference/frame_0060.png,output/straight_run_20261203/wide_drive_frames/frame_0060.png,original file,
+right_reference,61,3.59,images/right_reference/frame_0061.png,output/straight_run_20261203/wide_drive_frames/frame_0061.png,original file,
+right_reference,62,3.647,images/right_reference/frame_0062.png,output/straight_run_20261203/wide_drive_frames/frame_0062.png,original file,
+right_reference,63,3.705,images/right_reference/frame_0063.png,output/straight_run_20261203/wide_drive_frames/frame_0063.png,original file,
+right_reference,64,3.765,images/right_reference/frame_0064.png,output/straight_run_20261203/wide_drive_frames/frame_0064.png,original file,
+right_reference,65,3.821,images/right_reference/frame_0065.png,output/straight_run_20261203/wide_drive_frames/frame_0065.png,original file,
+right_reference,66,3.89,images/right_reference/frame_0066.png,output/straight_run_20261203/wide_drive_frames/frame_0066.png,original file,
+right_hand_guided,0,0.0,images/right_hand_guided/frame_0000.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0000.jpg,original file,
+right_hand_guided,1,0.201731,images/right_hand_guided/frame_0001.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0001.jpg,original file,
+right_hand_guided,2,0.403466,images/right_hand_guided/frame_0002.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0002.jpg,original file,
+right_hand_guided,3,0.605199,images/right_hand_guided/frame_0003.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0003.jpg,original file,
+right_hand_guided,4,0.806933,images/right_hand_guided/frame_0004.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0004.jpg,original file,
+right_hand_guided,5,1.008666,images/right_hand_guided/frame_0005.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0005.jpg,original file,
+right_hand_guided,6,1.210401,images/right_hand_guided/frame_0006.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0006.jpg,original file,
+right_hand_guided,7,1.412134,images/right_hand_guided/frame_0007.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0007.jpg,original file,
+right_hand_guided,8,1.613868,images/right_hand_guided/frame_0008.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0008.jpg,original file,
+right_hand_guided,9,1.815601,images/right_hand_guided/frame_0009.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0009.jpg,original file,
+right_hand_guided,10,2.017334,images/right_hand_guided/frame_0010.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0010.jpg,original file,
+right_hand_guided,11,2.168634,images/right_hand_guided/frame_0011.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0011.jpg,original file,
+right_hand_guided,12,2.370366,images/right_hand_guided/frame_0012.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0012.jpg,original file,
+right_hand_guided,13,2.572102,images/right_hand_guided/frame_0013.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0013.jpg,original file,
+right_hand_guided,14,2.773832,images/right_hand_guided/frame_0014.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0014.jpg,original file,
+right_hand_guided,15,2.975564,images/right_hand_guided/frame_0015.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0015.jpg,original file,
+right_hand_guided,16,3.177297,images/right_hand_guided/frame_0016.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0016.jpg,original file,
+right_hand_guided,17,3.37903,images/right_hand_guided/frame_0017.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0017.jpg,original file,
+right_hand_guided,18,3.580762,images/right_hand_guided/frame_0018.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0018.jpg,original file,
+right_hand_guided,19,3.782493,images/right_hand_guided/frame_0019.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0019.jpg,original file,
+right_hand_guided,20,3.984226,images/right_hand_guided/frame_0020.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0020.jpg,original file,
+right_hand_guided,21,4.185957,images/right_hand_guided/frame_0021.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0021.jpg,original file,
+right_hand_guided,22,4.38769,images/right_hand_guided/frame_0022.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0022.jpg,original file,
+right_hand_guided,23,4.589419,images/right_hand_guided/frame_0023.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0023.jpg,original file,
+right_hand_guided,24,4.791151,images/right_hand_guided/frame_0024.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0024.jpg,original file,
+right_hand_guided,25,4.992882,images/right_hand_guided/frame_0025.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0025.jpg,original file,
+right_hand_guided,26,5.194613,images/right_hand_guided/frame_0026.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0026.jpg,original file,
+right_hand_guided,27,5.396345,images/right_hand_guided/frame_0027.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0027.jpg,original file,
+right_hand_guided,28,5.598075,images/right_hand_guided/frame_0028.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0028.jpg,original file,
+right_hand_guided,29,5.799807,images/right_hand_guided/frame_0029.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0029.jpg,original file,
+right_hand_guided,30,6.001537,images/right_hand_guided/frame_0030.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0030.jpg,original file,
+right_hand_guided,31,6.203267,images/right_hand_guided/frame_0031.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0031.jpg,original file,
+right_hand_guided,32,6.404998,images/right_hand_guided/frame_0032.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0032.jpg,original file,
+right_hand_guided,33,6.606727,images/right_hand_guided/frame_0033.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0033.jpg,original file,
+right_hand_guided,34,6.808457,images/right_hand_guided/frame_0034.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0034.jpg,original file,
+right_hand_guided,35,7.010187,images/right_hand_guided/frame_0035.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0035.jpg,original file,
+right_hand_guided,36,7.211917,images/right_hand_guided/frame_0036.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0036.jpg,original file,
+right_hand_guided,37,7.413648,images/right_hand_guided/frame_0037.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0037.jpg,original file,
+right_hand_guided,38,7.615377,images/right_hand_guided/frame_0038.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0038.jpg,original file,
+right_hand_guided,39,7.817107,images/right_hand_guided/frame_0039.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0039.jpg,original file,
+right_hand_guided,40,8.018835,images/right_hand_guided/frame_0040.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0040.jpg,original file,
+right_hand_guided,41,8.170127,images/right_hand_guided/frame_0041.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0041.jpg,original file,
+right_hand_guided,42,8.371854,images/right_hand_guided/frame_0042.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0042.jpg,original file,
+right_hand_guided,43,8.573583,images/right_hand_guided/frame_0043.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0043.jpg,original file,
+right_hand_guided,44,8.775318,images/right_hand_guided/frame_0044.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0044.jpg,original file,
+right_hand_guided,45,8.977041,images/right_hand_guided/frame_0045.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0045.jpg,original file,
+right_hand_guided,46,9.17877,images/right_hand_guided/frame_0046.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0046.jpg,original file,
+right_hand_guided,47,9.380499,images/right_hand_guided/frame_0047.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0047.jpg,original file,
+right_hand_guided,48,9.582227,images/right_hand_guided/frame_0048.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0048.jpg,original file,
+right_hand_guided,49,9.783961,images/right_hand_guided/frame_0049.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0049.jpg,original file,
+right_hand_guided,50,9.985689,images/right_hand_guided/frame_0050.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0050.jpg,original file,
+right_hand_guided,51,10.187418,images/right_hand_guided/frame_0051.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0051.jpg,original file,
+right_hand_guided,52,10.389146,images/right_hand_guided/frame_0052.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0052.jpg,original file,
+right_hand_guided,53,10.591113,images/right_hand_guided/frame_0053.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0053.jpg,original file,
+right_hand_guided,54,10.796672,images/right_hand_guided/frame_0054.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0054.jpg,original file,
+right_hand_guided,55,11.005639,images/right_hand_guided/frame_0055.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0055.jpg,original file,
+right_hand_guided,56,11.218307,images/right_hand_guided/frame_0056.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0056.jpg,original file,
+right_hand_guided,57,11.379346,images/right_hand_guided/frame_0057.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0057.jpg,original file,
+right_hand_guided,58,11.596915,images/right_hand_guided/frame_0058.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0058.jpg,original file,
+right_hand_guided,59,11.814482,images/right_hand_guided/frame_0059.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0059.jpg,original file,
+right_hand_guided,60,11.977658,images/right_hand_guided/frame_0060.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0060.jpg,original file,
+right_hand_guided,61,12.195963,images/right_hand_guided/frame_0061.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0061.jpg,original file,
+right_hand_guided,62,12.41692,images/right_hand_guided/frame_0062.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0062.jpg,original file,
+right_hand_guided,63,12.586782,images/right_hand_guided/frame_0063.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0063.jpg,original file,
+right_hand_guided,64,12.820244,images/right_hand_guided/frame_0064.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0064.jpg,original file,
+right_hand_guided,65,12.997014,images/right_hand_guided/frame_0065.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0065.jpg,original file,
+right_hand_guided,66,13.17649,images/right_hand_guided/frame_0066.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0066.jpg,original file,
+right_hand_guided,67,13.367133,images/right_hand_guided/frame_0067.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0067.jpg,original file,
+right_hand_guided,68,13.562686,images/right_hand_guided/frame_0068.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0068.jpg,original file,
+right_hand_guided,69,13.811269,images/right_hand_guided/frame_0069.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0069.jpg,original file,
+right_hand_guided,70,13.993122,images/right_hand_guided/frame_0070.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0070.jpg,original file,RIGHT
+right_hand_guided,71,14.174975,images/right_hand_guided/frame_0071.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0071.jpg,original file,RIGHT
+right_hand_guided,72,14.417443,images/right_hand_guided/frame_0072.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0072.jpg,original file,RIGHT
+right_hand_guided,73,14.599295,images/right_hand_guided/frame_0073.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0073.jpg,original file,RIGHT
+right_hand_guided,74,14.781145,images/right_hand_guided/frame_0074.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0074.jpg,original file,RIGHT
+right_hand_guided,75,14.964103,images/right_hand_guided/frame_0075.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0075.jpg,original file,RIGHT
+right_hand_guided,76,15.20878,images/right_hand_guided/frame_0076.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0076.jpg,original file,RIGHT
+right_hand_guided,77,15.393433,images/right_hand_guided/frame_0077.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0077.jpg,original file,RIGHT
+right_hand_guided,78,15.58197,images/right_hand_guided/frame_0078.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0078.jpg,original file,RIGHT
+right_hand_guided,79,15.771115,images/right_hand_guided/frame_0079.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0079.jpg,original file,RIGHT
+right_hand_guided,80,15.96026,images/right_hand_guided/frame_0080.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0080.jpg,original file,RIGHT
+right_hand_guided,81,16.214165,images/right_hand_guided/frame_0081.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0081.jpg,original file,RIGHT
+right_hand_guided,82,16.405669,images/right_hand_guided/frame_0082.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0082.jpg,original file,RIGHT
+right_hand_guided,83,16.599603,images/right_hand_guided/frame_0083.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0083.jpg,original file,RIGHT
+right_hand_guided,84,16.795947,images/right_hand_guided/frame_0084.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0084.jpg,original file,RIGHT
+right_hand_guided,85,16.995499,images/right_hand_guided/frame_0085.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0085.jpg,original file,RIGHT
+right_hand_guided,86,17.195749,images/right_hand_guided/frame_0086.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0086.jpg,original file,RIGHT
+right_hand_guided,87,17.396001,images/right_hand_guided/frame_0087.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0087.jpg,original file,RIGHT
+right_hand_guided,88,17.596252,images/right_hand_guided/frame_0088.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0088.jpg,original file,RIGHT
+right_hand_guided,89,17.79584,images/right_hand_guided/frame_0089.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0089.jpg,original file,
+right_hand_guided,90,17.992664,images/right_hand_guided/frame_0090.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0090.jpg,original file,
+right_hand_guided,91,18.185989,images/right_hand_guided/frame_0091.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0091.jpg,original file,
+right_hand_guided,92,18.37738,images/right_hand_guided/frame_0092.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0092.jpg,original file,
+right_hand_guided,93,18.566229,images/right_hand_guided/frame_0093.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0093.jpg,original file,
+right_hand_guided,94,18.817242,images/right_hand_guided/frame_0094.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0094.jpg,original file,
+right_hand_guided,95,19.003622,images/right_hand_guided/frame_0095.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0095.jpg,original file,
+right_hand_guided,96,19.190006,images/right_hand_guided/frame_0096.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0096.jpg,original file,
+right_hand_guided,97,19.375244,images/right_hand_guided/frame_0097.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0097.jpg,original file,
+right_hand_guided,98,19.619753,images/right_hand_guided/frame_0098.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0098.jpg,original file,
+right_hand_guided,99,19.802707,images/right_hand_guided/frame_0099.jpg,output/straight_run_20261203/manual_uturn_20261203_1616/frame_0099.jpg,original file,
+left_mirrored,0,0.0,images/left_mirrored/frame_0000.png,output/straight_run_20261203/wide_drive_frames/frame_0000.png,horizontal mirror,
+left_mirrored,1,0.062,images/left_mirrored/frame_0001.png,output/straight_run_20261203/wide_drive_frames/frame_0001.png,horizontal mirror,
+left_mirrored,2,0.125,images/left_mirrored/frame_0002.png,output/straight_run_20261203/wide_drive_frames/frame_0002.png,horizontal mirror,
+left_mirrored,3,0.184,images/left_mirrored/frame_0003.png,output/straight_run_20261203/wide_drive_frames/frame_0003.png,horizontal mirror,
+left_mirrored,4,0.253,images/left_mirrored/frame_0004.png,output/straight_run_20261203/wide_drive_frames/frame_0004.png,horizontal mirror,
+left_mirrored,5,0.325,images/left_mirrored/frame_0005.png,output/straight_run_20261203/wide_drive_frames/frame_0005.png,horizontal mirror,
+left_mirrored,6,0.387,images/left_mirrored/frame_0006.png,output/straight_run_20261203/wide_drive_frames/frame_0006.png,horizontal mirror,
+left_mirrored,7,0.448,images/left_mirrored/frame_0007.png,output/straight_run_20261203/wide_drive_frames/frame_0007.png,horizontal mirror,
+left_mirrored,8,0.507,images/left_mirrored/frame_0008.png,output/straight_run_20261203/wide_drive_frames/frame_0008.png,horizontal mirror,
+left_mirrored,9,0.569,images/left_mirrored/frame_0009.png,output/straight_run_20261203/wide_drive_frames/frame_0009.png,horizontal mirror,
+left_mirrored,10,0.63,images/left_mirrored/frame_0010.png,output/straight_run_20261203/wide_drive_frames/frame_0010.png,horizontal mirror,
+left_mirrored,11,0.695,images/left_mirrored/frame_0011.png,output/straight_run_20261203/wide_drive_frames/frame_0011.png,horizontal mirror,
+left_mirrored,12,0.757,images/left_mirrored/frame_0012.png,output/straight_run_20261203/wide_drive_frames/frame_0012.png,horizontal mirror,
+left_mirrored,13,0.817,images/left_mirrored/frame_0013.png,output/straight_run_20261203/wide_drive_frames/frame_0013.png,horizontal mirror,
+left_mirrored,14,0.876,images/left_mirrored/frame_0014.png,output/straight_run_20261203/wide_drive_frames/frame_0014.png,horizontal mirror,
+left_mirrored,15,0.935,images/left_mirrored/frame_0015.png,output/straight_run_20261203/wide_drive_frames/frame_0015.png,horizontal mirror,
+left_mirrored,16,0.99,images/left_mirrored/frame_0016.png,output/straight_run_20261203/wide_drive_frames/frame_0016.png,horizontal mirror,
+left_mirrored,17,1.05,images/left_mirrored/frame_0017.png,output/straight_run_20261203/wide_drive_frames/frame_0017.png,horizontal mirror,
+left_mirrored,18,1.108,images/left_mirrored/frame_0018.png,output/straight_run_20261203/wide_drive_frames/frame_0018.png,horizontal mirror,
+left_mirrored,19,1.163,images/left_mirrored/frame_0019.png,output/straight_run_20261203/wide_drive_frames/frame_0019.png,horizontal mirror,
+left_mirrored,20,1.222,images/left_mirrored/frame_0020.png,output/straight_run_20261203/wide_drive_frames/frame_0020.png,horizontal mirror,
+left_mirrored,21,1.281,images/left_mirrored/frame_0021.png,output/straight_run_20261203/wide_drive_frames/frame_0021.png,horizontal mirror,
+left_mirrored,22,1.336,images/left_mirrored/frame_0022.png,output/straight_run_20261203/wide_drive_frames/frame_0022.png,horizontal mirror,
+left_mirrored,23,1.394,images/left_mirrored/frame_0023.png,output/straight_run_20261203/wide_drive_frames/frame_0023.png,horizontal mirror,
+left_mirrored,24,1.452,images/left_mirrored/frame_0024.png,output/straight_run_20261203/wide_drive_frames/frame_0024.png,horizontal mirror,
+left_mirrored,25,1.507,images/left_mirrored/frame_0025.png,output/straight_run_20261203/wide_drive_frames/frame_0025.png,horizontal mirror,
+left_mirrored,26,1.567,images/left_mirrored/frame_0026.png,output/straight_run_20261203/wide_drive_frames/frame_0026.png,horizontal mirror,
+left_mirrored,27,1.625,images/left_mirrored/frame_0027.png,output/straight_run_20261203/wide_drive_frames/frame_0027.png,horizontal mirror,
+left_mirrored,28,1.68,images/left_mirrored/frame_0028.png,output/straight_run_20261203/wide_drive_frames/frame_0028.png,horizontal mirror,
+left_mirrored,29,1.739,images/left_mirrored/frame_0029.png,output/straight_run_20261203/wide_drive_frames/frame_0029.png,horizontal mirror,
+left_mirrored,30,1.796,images/left_mirrored/frame_0030.png,output/straight_run_20261203/wide_drive_frames/frame_0030.png,horizontal mirror,
+left_mirrored,31,1.851,images/left_mirrored/frame_0031.png,output/straight_run_20261203/wide_drive_frames/frame_0031.png,horizontal mirror,
+left_mirrored,32,1.909,images/left_mirrored/frame_0032.png,output/straight_run_20261203/wide_drive_frames/frame_0032.png,horizontal mirror,
+left_mirrored,33,1.967,images/left_mirrored/frame_0033.png,output/straight_run_20261203/wide_drive_frames/frame_0033.png,horizontal mirror,
+left_mirrored,34,2.022,images/left_mirrored/frame_0034.png,output/straight_run_20261203/wide_drive_frames/frame_0034.png,horizontal mirror,
+left_mirrored,35,2.082,images/left_mirrored/frame_0035.png,output/straight_run_20261203/wide_drive_frames/frame_0035.png,horizontal mirror,
+left_mirrored,36,2.14,images/left_mirrored/frame_0036.png,output/straight_run_20261203/wide_drive_frames/frame_0036.png,horizontal mirror,
+left_mirrored,37,2.197,images/left_mirrored/frame_0037.png,output/straight_run_20261203/wide_drive_frames/frame_0037.png,horizontal mirror,
+left_mirrored,38,2.256,images/left_mirrored/frame_0038.png,output/straight_run_20261203/wide_drive_frames/frame_0038.png,horizontal mirror,
+left_mirrored,39,2.312,images/left_mirrored/frame_0039.png,output/straight_run_20261203/wide_drive_frames/frame_0039.png,horizontal mirror,
+left_mirrored,40,2.371,images/left_mirrored/frame_0040.png,output/straight_run_20261203/wide_drive_frames/frame_0040.png,horizontal mirror,
+left_mirrored,41,2.43,images/left_mirrored/frame_0041.png,output/straight_run_20261203/wide_drive_frames/frame_0041.png,horizontal mirror,
+left_mirrored,42,2.486,images/left_mirrored/frame_0042.png,output/straight_run_20261203/wide_drive_frames/frame_0042.png,horizontal mirror,
+left_mirrored,43,2.545,images/left_mirrored/frame_0043.png,output/straight_run_20261203/wide_drive_frames/frame_0043.png,horizontal mirror,
+left_mirrored,44,2.603,images/left_mirrored/frame_0044.png,output/straight_run_20261203/wide_drive_frames/frame_0044.png,horizontal mirror,
+left_mirrored,45,2.658,images/left_mirrored/frame_0045.png,output/straight_run_20261203/wide_drive_frames/frame_0045.png,horizontal mirror,
+left_mirrored,46,2.717,images/left_mirrored/frame_0046.png,output/straight_run_20261203/wide_drive_frames/frame_0046.png,horizontal mirror,
+left_mirrored,47,2.776,images/left_mirrored/frame_0047.png,output/straight_run_20261203/wide_drive_frames/frame_0047.png,horizontal mirror,
+left_mirrored,48,2.831,images/left_mirrored/frame_0048.png,output/straight_run_20261203/wide_drive_frames/frame_0048.png,horizontal mirror,
+left_mirrored,49,2.89,images/left_mirrored/frame_0049.png,output/straight_run_20261203/wide_drive_frames/frame_0049.png,horizontal mirror,
+left_mirrored,50,2.948,images/left_mirrored/frame_0050.png,output/straight_run_20261203/wide_drive_frames/frame_0050.png,horizontal mirror,
+left_mirrored,51,3.004,images/left_mirrored/frame_0051.png,output/straight_run_20261203/wide_drive_frames/frame_0051.png,horizontal mirror,LEFT
+left_mirrored,52,3.065,images/left_mirrored/frame_0052.png,output/straight_run_20261203/wide_drive_frames/frame_0052.png,horizontal mirror,LEFT
+left_mirrored,53,3.125,images/left_mirrored/frame_0053.png,output/straight_run_20261203/wide_drive_frames/frame_0053.png,horizontal mirror,LEFT
+left_mirrored,54,3.18,images/left_mirrored/frame_0054.png,output/straight_run_20261203/wide_drive_frames/frame_0054.png,horizontal mirror,LEFT
+left_mirrored,55,3.239,images/left_mirrored/frame_0055.png,output/straight_run_20261203/wide_drive_frames/frame_0055.png,horizontal mirror,LEFT
+left_mirrored,56,3.298,images/left_mirrored/frame_0056.png,output/straight_run_20261203/wide_drive_frames/frame_0056.png,horizontal mirror,LEFT
+left_mirrored,57,3.354,images/left_mirrored/frame_0057.png,output/straight_run_20261203/wide_drive_frames/frame_0057.png,horizontal mirror,LEFT
+left_mirrored,58,3.415,images/left_mirrored/frame_0058.png,output/straight_run_20261203/wide_drive_frames/frame_0058.png,horizontal mirror,LEFT
+left_mirrored,59,3.474,images/left_mirrored/frame_0059.png,output/straight_run_20261203/wide_drive_frames/frame_0059.png,horizontal mirror,
+left_mirrored,60,3.531,images/left_mirrored/frame_0060.png,output/straight_run_20261203/wide_drive_frames/frame_0060.png,horizontal mirror,
+left_mirrored,61,3.59,images/left_mirrored/frame_0061.png,output/straight_run_20261203/wide_drive_frames/frame_0061.png,horizontal mirror,
+left_mirrored,62,3.647,images/left_mirrored/frame_0062.png,output/straight_run_20261203/wide_drive_frames/frame_0062.png,horizontal mirror,
+left_mirrored,63,3.705,images/left_mirrored/frame_0063.png,output/straight_run_20261203/wide_drive_frames/frame_0063.png,horizontal mirror,
+left_mirrored,64,3.765,images/left_mirrored/frame_0064.png,output/straight_run_20261203/wide_drive_frames/frame_0064.png,horizontal mirror,
+left_mirrored,65,3.821,images/left_mirrored/frame_0065.png,output/straight_run_20261203/wide_drive_frames/frame_0065.png,horizontal mirror,
+left_mirrored,66,3.89,images/left_mirrored/frame_0066.png,output/straight_run_20261203/wide_drive_frames/frame_0066.png,horizontal mirror,
+ambiguous_marking,0,0.0,images/ambiguous_marking/frame_0000.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,1,0.096,images/ambiguous_marking/frame_0001.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,2,0.193,images/ambiguous_marking/frame_0002.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,3,0.302,images/ambiguous_marking/frame_0003.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,4,0.409,images/ambiguous_marking/frame_0004.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,5,0.504,images/ambiguous_marking/frame_0005.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,6,0.601,images/ambiguous_marking/frame_0006.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,7,0.695,images/ambiguous_marking/frame_0007.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,8,0.791,images/ambiguous_marking/frame_0008.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,9,0.885,images/ambiguous_marking/frame_0009.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,10,0.983,images/ambiguous_marking/frame_0010.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,11,1.082,images/ambiguous_marking/frame_0011.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,12,1.176,images/ambiguous_marking/frame_0012.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,13,1.284,images/ambiguous_marking/frame_0013.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,14,1.377,images/ambiguous_marking/frame_0014.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,15,1.475,images/ambiguous_marking/frame_0015.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,16,1.571,images/ambiguous_marking/frame_0016.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,17,1.669,images/ambiguous_marking/frame_0017.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,18,1.765,images/ambiguous_marking/frame_0018.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,19,1.858,images/ambiguous_marking/frame_0019.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,20,1.955,images/ambiguous_marking/frame_0020.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,21,2.055,images/ambiguous_marking/frame_0021.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,22,2.151,images/ambiguous_marking/frame_0022.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,23,2.247,images/ambiguous_marking/frame_0023.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,24,2.347,images/ambiguous_marking/frame_0024.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,25,2.444,images/ambiguous_marking/frame_0025.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,26,2.536,images/ambiguous_marking/frame_0026.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,27,2.637,images/ambiguous_marking/frame_0027.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,28,2.733,images/ambiguous_marking/frame_0028.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,29,2.829,images/ambiguous_marking/frame_0029.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,30,2.925,images/ambiguous_marking/frame_0030.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,31,3.017,images/ambiguous_marking/frame_0031.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,32,3.114,images/ambiguous_marking/frame_0032.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,33,3.205,images/ambiguous_marking/frame_0033.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,34,3.3,images/ambiguous_marking/frame_0034.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,35,3.393,images/ambiguous_marking/frame_0035.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,36,3.489,images/ambiguous_marking/frame_0036.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,37,3.588,images/ambiguous_marking/frame_0037.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,38,3.681,images/ambiguous_marking/frame_0038.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,39,3.776,images/ambiguous_marking/frame_0039.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,40,3.867,images/ambiguous_marking/frame_0040.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,41,3.964,images/ambiguous_marking/frame_0041.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,42,4.056,images/ambiguous_marking/frame_0042.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,43,4.153,images/ambiguous_marking/frame_0043.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,44,4.248,images/ambiguous_marking/frame_0044.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,45,4.345,images/ambiguous_marking/frame_0045.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,46,4.441,images/ambiguous_marking/frame_0046.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,47,4.532,images/ambiguous_marking/frame_0047.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,48,4.629,images/ambiguous_marking/frame_0048.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,49,4.722,images/ambiguous_marking/frame_0049.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,50,4.818,images/ambiguous_marking/frame_0050.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,51,4.916,images/ambiguous_marking/frame_0051.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,52,5.009,images/ambiguous_marking/frame_0052.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,53,5.109,images/ambiguous_marking/frame_0053.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,54,5.201,images/ambiguous_marking/frame_0054.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,55,5.298,images/ambiguous_marking/frame_0055.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,56,5.39,images/ambiguous_marking/frame_0056.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,57,5.485,images/ambiguous_marking/frame_0057.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,58,5.58,images/ambiguous_marking/frame_0058.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,
+ambiguous_marking,59,5.683,images/ambiguous_marking/frame_0059.png,output/lane_only_demo_20261206/correction_28/raw_video.avi,decode raw clip,UNCLEAR
+no_lane,210,,images/no_lane/frame_0210.png,Negative/Negative210.jpg,resized to 640 x 480,UNCLEAR
+no_lane,211,,images/no_lane/frame_0211.png,Negative/Negative211.jpg,resized to 640 x 480,UNCLEAR
+no_lane,212,,images/no_lane/frame_0212.png,Negative/Negative212.jpg,resized to 640 x 480,UNCLEAR
+no_lane,213,,images/no_lane/frame_0213.png,Negative/Negative213.jpg,resized to 640 x 480,UNCLEAR
+no_lane,214,,images/no_lane/frame_0214.png,Negative/Negative214.jpg,resized to 640 x 480,UNCLEAR
+no_lane,215,,images/no_lane/frame_0215.png,Negative/Negative215.jpg,resized to 640 x 480,UNCLEAR
+no_lane,216,,images/no_lane/frame_0216.png,Negative/Negative216.jpg,resized to 640 x 480,UNCLEAR
+no_lane,217,,images/no_lane/frame_0217.png,Negative/Negative217.jpg,resized to 640 x 480,UNCLEAR
+no_lane,218,,images/no_lane/frame_0218.png,Negative/Negative218.jpg,resized to 640 x 480,UNCLEAR
+no_lane,219,,images/no_lane/frame_0219.png,Negative/Negative219.jpg,resized to 640 x 480,UNCLEAR
+no_lane,220,,images/no_lane/frame_0220.png,Negative/Negative220.jpg,resized to 640 x 480,UNCLEAR
+no_lane,221,,images/no_lane/frame_0221.png,Negative/Negative221.jpg,resized to 640 x 480,UNCLEAR
+no_lane,222,,images/no_lane/frame_0222.png,Negative/Negative222.jpg,resized to 640 x 480,UNCLEAR
+no_lane,223,,images/no_lane/frame_0223.png,Negative/Negative223.jpg,resized to 640 x 480,UNCLEAR
+no_lane,224,,images/no_lane/frame_0224.png,Negative/Negative224.jpg,resized to 640 x 480,UNCLEAR
+no_lane,225,,images/no_lane/frame_0225.png,Negative/Negative225.jpg,resized to 640 x 480,UNCLEAR
+no_lane,226,,images/no_lane/frame_0226.png,Negative/Negative226.jpg,resized to 640 x 480,UNCLEAR
+no_lane,227,,images/no_lane/frame_0227.png,Negative/Negative227.jpg,resized to 640 x 480,UNCLEAR
+no_lane,228,,images/no_lane/frame_0228.png,Negative/Negative228.jpg,resized to 640 x 480,UNCLEAR
+no_lane,229,,images/no_lane/frame_0229.png,Negative/Negative229.jpg,resized to 640 x 480,UNCLEAR
+no_lane,230,,images/no_lane/frame_0230.png,Negative/Negative230.jpg,resized to 640 x 480,UNCLEAR
+no_lane,231,,images/no_lane/frame_0231.png,Negative/Negative231.jpg,resized to 640 x 480,UNCLEAR
+no_lane,232,,images/no_lane/frame_0232.png,Negative/Negative232.jpg,resized to 640 x 480,UNCLEAR
+no_lane,233,,images/no_lane/frame_0233.png,Negative/Negative233.jpg,resized to 640 x 480,UNCLEAR
+no_lane,234,,images/no_lane/frame_0234.png,Negative/Negative234.jpg,resized to 640 x 480,UNCLEAR
+no_lane,235,,images/no_lane/frame_0235.png,Negative/Negative235.jpg,resized to 640 x 480,UNCLEAR
+no_lane,236,,images/no_lane/frame_0236.png,Negative/Negative236.jpg,resized to 640 x 480,UNCLEAR
+no_lane,237,,images/no_lane/frame_0237.png,Negative/Negative237.jpg,resized to 640 x 480,UNCLEAR
+no_lane,238,,images/no_lane/frame_0238.png,Negative/Negative238.jpg,resized to 640 x 480,UNCLEAR
+no_lane,239,,images/no_lane/frame_0239.png,Negative/Negative239.jpg,resized to 640 x 480,UNCLEAR
+no_lane,240,,images/no_lane/frame_0240.png,Negative/Negative240.jpg,resized to 640 x 480,UNCLEAR
+no_lane,241,,images/no_lane/frame_0241.png,Negative/Negative241.jpg,resized to 640 x 480,UNCLEAR
+no_lane,242,,images/no_lane/frame_0242.png,Negative/Negative242.jpg,resized to 640 x 480,UNCLEAR
+no_lane,243,,images/no_lane/frame_0243.png,Negative/Negative243.jpg,resized to 640 x 480,UNCLEAR
+no_lane,244,,images/no_lane/frame_0244.png,Negative/Negative244.jpg,resized to 640 x 480,UNCLEAR
+no_lane,245,,images/no_lane/frame_0245.png,Negative/Negative245.jpg,resized to 640 x 480,UNCLEAR
+no_lane,246,,images/no_lane/frame_0246.png,Negative/Negative246.jpg,resized to 640 x 480,UNCLEAR
+no_lane,247,,images/no_lane/frame_0247.png,Negative/Negative247.jpg,resized to 640 x 480,UNCLEAR
+no_lane,248,,images/no_lane/frame_0248.png,Negative/Negative248.jpg,resized to 640 x 480,UNCLEAR
+no_lane,249,,images/no_lane/frame_0249.png,Negative/Negative249.jpg,resized to 640 x 480,UNCLEAR
+no_lane,250,,images/no_lane/frame_0250.png,Negative/Negative250.jpg,resized to 640 x 480,UNCLEAR
+no_lane,251,,images/no_lane/frame_0251.png,Negative/Negative251.jpg,resized to 640 x 480,UNCLEAR
+no_lane,252,,images/no_lane/frame_0252.png,Negative/Negative252.jpg,resized to 640 x 480,UNCLEAR
+no_lane,253,,images/no_lane/frame_0253.png,Negative/Negative253.jpg,resized to 640 x 480,UNCLEAR
+no_lane,254,,images/no_lane/frame_0254.png,Negative/Negative254.jpg,resized to 640 x 480,UNCLEAR
+no_lane,255,,images/no_lane/frame_0255.png,Negative/Negative255.jpg,resized to 640 x 480,UNCLEAR
+no_lane,256,,images/no_lane/frame_0256.png,Negative/Negative256.jpg,resized to 640 x 480,UNCLEAR
+no_lane,257,,images/no_lane/frame_0257.png,Negative/Negative257.jpg,resized to 640 x 480,UNCLEAR
+no_lane,258,,images/no_lane/frame_0258.png,Negative/Negative258.jpg,resized to 640 x 480,UNCLEAR
+no_lane,259,,images/no_lane/frame_0259.png,Negative/Negative259.jpg,resized to 640 x 480,UNCLEAR
+no_lane,260,,images/no_lane/frame_0260.png,Negative/Negative260.jpg,resized to 640 x 480,UNCLEAR
+no_lane,261,,images/no_lane/frame_0261.png,Negative/Negative261.jpg,resized to 640 x 480,UNCLEAR
+no_lane,262,,images/no_lane/frame_0262.png,Negative/Negative262.jpg,resized to 640 x 480,UNCLEAR
+no_lane,263,,images/no_lane/frame_0263.png,Negative/Negative263.jpg,resized to 640 x 480,UNCLEAR
+no_lane,264,,images/no_lane/frame_0264.png,Negative/Negative264.jpg,resized to 640 x 480,UNCLEAR
+no_lane,265,,images/no_lane/frame_0265.png,Negative/Negative265.jpg,resized to 640 x 480,UNCLEAR
+no_lane,266,,images/no_lane/frame_0266.png,Negative/Negative266.jpg,resized to 640 x 480,UNCLEAR
+no_lane,267,,images/no_lane/frame_0267.png,Negative/Negative267.jpg,resized to 640 x 480,UNCLEAR
+no_lane,268,,images/no_lane/frame_0268.png,Negative/Negative268.jpg,resized to 640 x 480,UNCLEAR
+no_lane,269,,images/no_lane/frame_0269.png,Negative/Negative269.jpg,resized to 640 x 480,UNCLEAR
+no_lane,270,,images/no_lane/frame_0270.png,Negative/Negative270.jpg,resized to 640 x 480,UNCLEAR
+no_lane,271,,images/no_lane/frame_0271.png,Negative/Negative271.jpg,resized to 640 x 480,UNCLEAR
+no_lane,272,,images/no_lane/frame_0272.png,Negative/Negative272.jpg,resized to 640 x 480,UNCLEAR
+no_lane,273,,images/no_lane/frame_0273.png,Negative/Negative273.jpg,resized to 640 x 480,UNCLEAR
+no_lane,274,,images/no_lane/frame_0274.png,Negative/Negative274.jpg,resized to 640 x 480,UNCLEAR
+no_lane,275,,images/no_lane/frame_0275.png,Negative/Negative275.jpg,resized to 640 x 480,UNCLEAR
+no_lane,276,,images/no_lane/frame_0276.png,Negative/Negative276.jpg,resized to 640 x 480,UNCLEAR
+no_lane,277,,images/no_lane/frame_0277.png,Negative/Negative277.jpg,resized to 640 x 480,UNCLEAR
+no_lane,278,,images/no_lane/frame_0278.png,Negative/Negative278.jpg,resized to 640 x 480,UNCLEAR
+no_lane,279,,images/no_lane/frame_0279.png,Negative/Negative279.jpg,resized to 640 x 480,UNCLEAR
+no_lane,280,,images/no_lane/frame_0280.png,Negative/Negative280.jpg,resized to 640 x 480,UNCLEAR
+no_lane,281,,images/no_lane/frame_0281.png,Negative/Negative281.jpg,resized to 640 x 480,UNCLEAR
+no_lane,282,,images/no_lane/frame_0282.png,Negative/Negative282.jpg,resized to 640 x 480,UNCLEAR
+no_lane,283,,images/no_lane/frame_0283.png,Negative/Negative283.jpg,resized to 640 x 480,UNCLEAR
+no_lane,284,,images/no_lane/frame_0284.png,Negative/Negative284.jpg,resized to 640 x 480,UNCLEAR
+no_lane,285,,images/no_lane/frame_0285.png,Negative/Negative285.jpg,resized to 640 x 480,UNCLEAR
+no_lane,286,,images/no_lane/frame_0286.png,Negative/Negative286.jpg,resized to 640 x 480,UNCLEAR
+no_lane,287,,images/no_lane/frame_0287.png,Negative/Negative287.jpg,resized to 640 x 480,UNCLEAR
+no_lane,288,,images/no_lane/frame_0288.png,Negative/Negative288.jpg,resized to 640 x 480,UNCLEAR
+no_lane,289,,images/no_lane/frame_0289.png,Negative/Negative289.jpg,resized to 640 x 480,UNCLEAR
+no_lane,290,,images/no_lane/frame_0290.png,Negative/Negative290.jpg,resized to 640 x 480,UNCLEAR
+no_lane,291,,images/no_lane/frame_0291.png,Negative/Negative291.jpg,resized to 640 x 480,UNCLEAR
+no_lane,292,,images/no_lane/frame_0292.png,Negative/Negative292.jpg,resized to 640 x 480,UNCLEAR
+no_lane,293,,images/no_lane/frame_0293.png,Negative/Negative293.jpg,resized to 640 x 480,UNCLEAR
+no_lane,294,,images/no_lane/frame_0294.png,Negative/Negative294.jpg,resized to 640 x 480,UNCLEAR
+no_lane,295,,images/no_lane/frame_0295.png,Negative/Negative295.jpg,resized to 640 x 480,UNCLEAR
+no_lane,296,,images/no_lane/frame_0296.png,Negative/Negative296.jpg,resized to 640 x 480,UNCLEAR
+no_lane,297,,images/no_lane/frame_0297.png,Negative/Negative297.jpg,resized to 640 x 480,UNCLEAR
+no_lane,298,,images/no_lane/frame_0298.png,Negative/Negative298.jpg,resized to 640 x 480,UNCLEAR
+no_lane,299,,images/no_lane/frame_0299.png,Negative/Negative299.jpg,resized to 640 x 480,UNCLEAR

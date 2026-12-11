@@ -1,0 +1,13 @@
+group,first_frame,last_frame,visible_direction,source_kind,review_note
+straight_reference,0,24,RIGHT,real,Near lane is straight and both tapes visibly turn right farther ahead
+straight_second_recording,0,39,NO_BEND,real,Both intended tapes describe a straight section; the separate bright marking belongs to the adjacent mat
+right_reference,0,66,RIGHT,real,The route bends right in the full camera image; early views show the bend in the distance
+right_hand_guided,0,39,RIGHT,real,Right bend visible beyond the approach even when the inner tape is partly clipped
+right_hand_guided,40,40,AMBIGUOUS,real,Motion blur obscures the turn direction
+right_hand_guided,41,64,RIGHT,real,Both intended tapes lead into a visible right bend
+right_hand_guided,65,66,AMBIGUOUS,real,Hand occludes the far part of the bend
+right_hand_guided,67,99,RIGHT,real,Right bend visible in full image; inner tape often begins below look-ahead row
+left_mirrored,0,66,LEFT,mirrored,Horizontal mirror of the right reference with opposite visual direction
+ambiguous_marking,0,51,NO_BEND,real,Intended lane is straight; adjacent bright material is a distractor
+ambiguous_marking,52,59,AMBIGUOUS,real,One intended tape is clipped or ends; nearby marking is not the other tape
+no_lane,210,299,NO_LANE,real,No intended tape lane in the floor views

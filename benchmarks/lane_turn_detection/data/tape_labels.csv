@@ -1,0 +1,20 @@
+group,source_index,left_210,right_210,left_320,right_320,notes
+straight_reference,0,165,483,91,544,prior raw-frame annotation
+straight_reference,24,151,475,81,521,prior raw-frame annotation
+straight_second_recording,0,246,583,172,,outer right tape centre clipped at row 320
+straight_second_recording,17,246,583,172,,outer right tape centre clipped at row 320
+straight_second_recording,39,246,583,172,,outer right tape centre clipped at row 320
+right_reference,0,178,496,102,557,prior raw-frame annotation
+right_reference,33,181,500,92,558,prior raw-frame annotation
+right_reference,52,143,464,67,503,approaching right bend
+right_reference,54,132,468,51,510,approaching right bend
+right_reference,56,125,469,41,504,approaching right bend
+right_hand_guided,64,215,,139,538,inner tape starts below row 210
+right_hand_guided,70,215,,139,538,inner tape starts below row 210
+right_hand_guided,76,215,,139,538,inner tape starts below row 210
+right_hand_guided,82,215,,139,538,inner tape starts below row 210
+right_hand_guided,88,215,,139,538,inner tape starts below row 210
+right_hand_guided,94,225,,149,555,inner tape starts below row 210
+ambiguous_marking,0,186,525,105,580,prior raw-frame annotation
+ambiguous_marking,29,168,520,92,577,prior raw-frame annotation
+ambiguous_marking,59,,,,317,adjacent bright line is not an intended tape
