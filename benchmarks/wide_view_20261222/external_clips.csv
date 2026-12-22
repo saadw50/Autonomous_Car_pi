@@ -1,0 +1,6 @@
+clip,fit,width,height,fps,frames,any_edge,both_seen,valid_pairs,stop,unclear,sha256,source
+deeppicar,fit,320,240,20.0,222,0,0,0,222,222,65392fe8885b2037213c0231ee2ec464de096586554784b5f9c34f2a4eb77fbd,https://github.com/dctian/DeepPiCar/blob/d01bd627c0bbbf4d167cbfdd9ad86f4741c3496c/models/lane_navigation/data/images/video01.avi
+deeppicar,crop,320,240,20.0,222,0,0,0,222,222,65392fe8885b2037213c0231ee2ec464de096586554784b5f9c34f2a4eb77fbd,https://github.com/dctian/DeepPiCar/blob/d01bd627c0bbbf4d167cbfdd9ad86f4741c3496c/models/lane_navigation/data/images/video01.avi
+safat99,fit,640,480,29.939,733,0,0,0,733,733,8986f617bb3b7361e201627fbbf1b1583478b8d1fab23d9d39075c955ff3fc44,https://github.com/Safat99/openCV-based-Autonomous-car-with-Raspberry-Pi/blob/9bf78c39af750740c077f125555b309f771054c6/assets/videos/vid1.mp4
+safat99,crop,640,480,29.939,733,0,0,0,733,733,8986f617bb3b7361e201627fbbf1b1583478b8d1fab23d9d39075c955ff3fc44,https://github.com/Safat99/openCV-based-Autonomous-car-with-Raspberry-Pi/blob/9bf78c39af750740c077f125555b309f771054c6/assets/videos/vid1.mp4
+udacity,fit,1280,720,29.97003,484,0,0,0,484,484,81062ee3b472732828098c7798a6a459ff239e7add8e94de69042c806dd3369f,https://github.com/udacity/CarND-Advanced-Lane-Lines/blob/91b080357290da37f533e2d0832f601c3e770d51/challenge_video.mp4

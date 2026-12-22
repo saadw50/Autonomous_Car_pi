@@ -1,0 +1,6 @@
+method,reference_crossings,matched,missed,extra,paired_frames,estimated_frames,acquiring_frames,stopped_frames
+opencv,83,83,0,20,89,10,8,1
+unet_camera,83,79,4,0,85,9,8,6
+unet_bird,83,83,0,1,90,9,8,1
+yolo11n_seg,83,83,0,1,89,10,8,1
+ufldv2,83,0,83,6,0,0,0,108

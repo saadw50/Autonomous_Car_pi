@@ -1,0 +1,12 @@
+clip,fit,first_frame,last_frame,count,left_seen,right_seen,tracker,pair_valid,bend,candidate,reason
+deeppicar,fit,1,5,5,0,0,STOP,0,UNCLEAR,UNCLEAR,no supported tape at steering row
+deeppicar,fit,6,222,217,0,0,STOP,0,UNCLEAR,UNCLEAR,scene rejected
+deeppicar,crop,1,5,5,0,0,STOP,0,UNCLEAR,UNCLEAR,no supported tape at steering row
+deeppicar,crop,6,222,217,0,0,STOP,0,UNCLEAR,UNCLEAR,scene rejected
+safat99,fit,1,733,733,0,0,STOP,0,UNCLEAR,UNCLEAR,scene rejected
+safat99,crop,1,733,733,0,0,STOP,0,UNCLEAR,UNCLEAR,scene rejected
+udacity,fit,1,64,64,0,0,STOP,0,UNCLEAR,UNCLEAR,scene rejected
+udacity,fit,65,111,47,0,0,STOP,0,UNCLEAR,UNCLEAR,no supported tape at steering row
+udacity,fit,112,112,1,0,0,STOP,0,UNCLEAR,UNCLEAR,no acquired pair
+udacity,fit,113,136,24,0,0,STOP,0,UNCLEAR,UNCLEAR,no supported tape at steering row
+udacity,fit,137,484,348,0,0,STOP,0,UNCLEAR,UNCLEAR,scene rejected
