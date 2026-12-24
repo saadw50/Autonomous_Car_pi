@@ -1,0 +1,7 @@
+﻿method,n,median_ms,p95_ms
+UNet-fit,3830,52.629,70.345
+Windows-ahead,3830,20.518,25.804
+UNet-ahead,3830,59.615,73.379
+UNet-windows,3830,64.219,84.513
+Dual-ahead,3830,69.274,91.278
+OpenCV-fit,3830,9.151,12.716

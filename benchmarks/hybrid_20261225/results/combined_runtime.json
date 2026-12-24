@@ -1,0 +1,22 @@
+{
+  "verified_endpoints": 19,
+  "peak_sampled_rss_mib": 144.8,
+  "drive": {
+    "n": 35,
+    "median_ms": 70.31,
+    "p95_ms": 75.6,
+    "mean_fps": 14.11
+  },
+  "legacy_07": {
+    "n": 60,
+    "median_ms": 69.22,
+    "p95_ms": 71.36,
+    "mean_fps": 14.56
+  },
+  "all": {
+    "n": 95,
+    "median_ms": 69.65,
+    "p95_ms": 73.12,
+    "mean_fps": 14.39
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "mode": "drive",
+  "simulated": false,
+  "armed": true,
+  "max_command": 40,
+  "requested_seconds": null,
+  "continuous": true,
+  "lane_profile": "unet-wide",
+  "smooth_turn": true,
+  "integral_gain": 0.0,
+  "camera_view": "full-width",
+  "image_size_px": [
+    640,
+    360
+  ],
+  "yolo_model": "yolov8n.pt",
+  "yolo_imgsz": 320,
+  "yolo_rate_hz": 4,
+  "lane_estimate_max_age_s": 0.5,
+  "bend_labels": {
+    "UNCLEAR": 5,
+    "STRAIGHT": 13,
+    "RIGHT": 17
+  },
+  "disarm_acknowledged": true,
+  "recording": "logs/run_20261222_135153",
+  "reason": "visual obstacle: run ended",
+  "frames": 35,
+  "states": {
+    "LANE_LOST": 4,
+    "LANE_FOLLOW": 30,
+    "OBSTACLE_STOP": 1
+  },
+  "readiness": {
+    "stale camera image": 1,
+    "object detector not ready": 1,
+    "both lane edges required": 2,
+    "ready": 30,
+    "visual obstacle: run ended": 1
+  },
+  "estimated_lane_frames": 0,
+  "integral_nonzero_samples": 0,
+  "integral_peak": 0.0,
+  "elapsed_s": 5.324,
+  "drive_s": 2.574
+}

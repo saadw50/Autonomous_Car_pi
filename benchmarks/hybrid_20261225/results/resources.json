@@ -1,0 +1,13 @@
+{
+  "seconds": 287.0,
+  "opencv": "5.0.0",
+  "python": "3.14.3",
+  "cpu_threads_per_worker": 1,
+  "workers": 4,
+  "backend": "OpenCV DNN CPU",
+  "opencl": false,
+  "initial_available_gib": 9.55,
+  "minimum_available_gib": 8.68,
+  "peak_sampled_total_rss_mib": 742.1,
+  "weights_sha256": "345839872b1396ac371365fec911cd1dfb8208c066bba7b422fd9f19122a4547"
+}

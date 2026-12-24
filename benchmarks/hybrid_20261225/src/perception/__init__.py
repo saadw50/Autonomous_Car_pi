@@ -1,0 +1,1 @@
+"""Offline white-tape perception."""
